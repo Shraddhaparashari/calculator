@@ -59,7 +59,6 @@ button:hover{
     transform: scale(1.05);
 }
 
-/* Special styling for operators */
 button:nth-child(4n){
     background-color: #ff4fa3;
     color: white;
@@ -69,6 +68,16 @@ button:nth-child(4n):hover{
     background-color: #e60073;
 }
 
+@media (max-width: 600px) {
+    .calculator {
+        width: 90%;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 15px;
+    }
+}
 
 
 
